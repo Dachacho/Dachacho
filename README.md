@@ -1,3 +1,3 @@
 # Dachi Arevadze
 
-SWE/CS student in Tbilisi, Georgia.
+Software Engineer. CS student in Tbilisi, Georgia.
