@@ -1,3 +1,3 @@
 # Dachi Arevadze
 
-CS student in Tbilisi, Georgia.
+SWE/CS student in Tbilisi, Georgia.
